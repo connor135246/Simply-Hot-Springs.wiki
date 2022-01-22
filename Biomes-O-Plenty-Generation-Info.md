@@ -24,7 +24,8 @@ If you disable BOP Hot Springs, this mod's Hot Springs will generate.
   3. Save your changes.
 
 Alternatively, you can set the config option "Generate Alongside Biomes O' Plenty Hot Springs" to true. This will make this mod's Hot Springs always generate, no matter if BOP Hot Springs are enabled or not. Of course, then there might be two different types of Hot Springs generating in your world.  
-If you're updating from v0.2.0 to v0.2.1 or later and had "Generate in Biomes O' Plenty World Type" set to true, "Generate Alongside Biomes O' Plenty Hot Springs" will also to set to true.
+
+Note: If you're updating from v0.2.0 to v0.2.1 or later and had "Generate in Biomes O' Plenty World Type" set to true, "Generate Alongside Biomes O' Plenty Hot Springs" will also to set to true.
 ## v0.2.0
 By default, this mod's Hot Springs won't generate in BOP worlds at all.  
 
