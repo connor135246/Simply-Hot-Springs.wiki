@@ -9,8 +9,7 @@
 - The particles that drip from blocks underneath Hot Spring Water are the color of vanilla Water instead of the color of Hot Spring Water.
 #### Biomes O' Plenty
 - Picking up Biomes O' Plenty Hot Spring Water in a Bucket will turn it into Simply Hot Springs Hot Spring Water.
-- This mod's Hot Springs don't generate in Biomes O' Plenty worlds with default settings.
-  - There are two ways to make this mod's Hot Springs generate in Biomes O' Plenty worlds: Disable Biomes O' Plenty Hot Springs on the world creation screen, or set the config option "Generate Alongside Biomes O' Plenty Hot Springs" to true. 
+- See also: [Biomes O' Plenty Generation Info](https://github.com/connor135246/Simply-Hot-Springs/wiki/Biomes-O'-Plenty-Generation-Info)
 
 ## 1.16.5
 #### Generation
