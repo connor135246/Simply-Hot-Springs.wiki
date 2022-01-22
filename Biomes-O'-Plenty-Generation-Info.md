@@ -21,6 +21,7 @@ If you disable BOP Hot Springs, this mod's Hot Springs will generate.
 - To disable from server.properties, before a world is created:
   1. Open server.properties.
   2. Set the `generator-settings` option to `{"generateHotSprings"\:false}`.
+  3. Save your changes.
 
 Alternatively, you can set the config option "Generate Alongside Biomes O' Plenty Hot Springs" to true. This will make this mod's Hot Springs always generate, no matter if BOP Hot Springs are enabled or not. Of course, then there might be two different types of Hot Springs generating in your world.
 
@@ -50,5 +51,4 @@ You probably will also want to disable BOP Hot Springs, so there aren't two type
 - To disable from server.properties, before a world is created:
   1. Open server.properties.
   2. Set the `generator-settings` option to `{"generateHotSprings"\:false}`.
-
-# Misc
+  3. Save your changes.
