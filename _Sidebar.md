@@ -6,6 +6,8 @@
 
 ## 1.12.2
 
+- [Biomes O' Plenty Generation Info](https://github.com/connor135246/Simply-Hot-Springs/wiki/Biomes-O'-Plenty-Generation-Info)
+
 - [Command](https://github.com/connor135246/Simply-Hot-Springs/wiki/Command-(1.12.2))
 
 ## 1.16.5
