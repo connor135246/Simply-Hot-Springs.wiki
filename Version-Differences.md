@@ -2,6 +2,7 @@
 #### Generation
 - You can blacklist or whitelist specific dimensions for Hot Spring generation.
 - In dimensions with bedrock ceilings, Hot Springs will always generate right against the ceiling.
+- Hot Springs won't generate in Superflat worlds unless the config option "Generate in Superflat World Type" is set to true.
 #### Misc
 - You can fish in Hot Spring Water.
 - Water mobs (such as Squids) can spawn in Hot Spring Water.
