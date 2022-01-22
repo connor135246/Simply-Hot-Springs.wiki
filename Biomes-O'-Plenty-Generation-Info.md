@@ -1,6 +1,6 @@
 # Biomes O' Plenty Generation Info
 Biomes O' Plenty (BOP) already has Hot Springs in 1.12.2, so if all settings are default, this mod's Hot Springs won't generate. There are a couple steps you have to take to make this mod's Hot Springs generate in BOP worlds.
-## v0.2.1+
+## v0.2.1 and later
 By default, this mod's Hot Springs don't generate in BOP worlds that have BOP Hot Springs enabled (which they are by default).  
 If you disable BOP Hot Springs, this mod's Hot Springs will generate.
 
