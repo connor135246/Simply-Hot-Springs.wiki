@@ -12,7 +12,7 @@
 - Picking up Biomes O' Plenty Hot Spring Water in a Bucket will turn it into Simply Hot Springs Hot Spring Water.
 - See also: [Biomes O' Plenty Generation Info](https://github.com/connor135246/Simply-Hot-Springs/wiki/Biomes-O-Plenty-Generation-Info)
 
-## 1.16.5
+## 1.16.5+
 #### Generation
 - You cannot blacklist or whitelist specific dimensions for Hot Spring generation. Hot Spring generation is based only on biome.
 - In dimensions with bedrock ceilings, Hot Spring generation will try to find a new surface below the ceiling instead of generating right against the ceiling.
