@@ -52,7 +52,7 @@ You can click on the listed biomes to check their `locationinfo` for the current
 ### QueryResult
 The number of biomes listed.
 ## `biometypes`
-Lists [Biome Dictionary](https://github.com/MinecraftForge/MinecraftForge/blob/1.12.x/src/main/java/net/minecraftforge/common/BiomeDictionary.java) Types their biomes.
+Lists [Biome Dictionary](https://github.com/MinecraftForge/MinecraftForge/blob/1.12.x/src/main/java/net/minecraftforge/common/BiomeDictionary.java) Types and their biomes.
 ### Usage
 * `/simplyhotsprings biometypes`  
 Lists all Biome Dictionary Types.
