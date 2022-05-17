@@ -29,7 +29,7 @@ Checks the given biome and whether Hot Springs can generate there.
 These are the results that are returned:
 1. **The name of the biome.**  
 You can click on this to put it in the chat box, for easy copy-pasting.
-2. **The biome's Types (from Forge's [Biome Dictionary](https://github.com/MinecraftForge/MinecraftForge/blob/1.16.x/src/main/java/net/minecraftforge/common/BiomeDictionary.java)).**  
+2. **The biome's Types (from Forge's Biome Dictionary ([1.16](https://github.com/MinecraftForge/MinecraftForge/blob/1.16.x/src/main/java/net/minecraftforge/common/BiomeDictionary.java#L32), [1.18](https://github.com/MinecraftForge/MinecraftForge/blob/1.18.x/src/main/java/net/minecraftforge/common/BiomeDictionary.java#L34))).**  
 You can click on these to put them in the chat box, for easy copy-pasting.
 3. **Whether Hot Springs can generate here.**  
 You can hover over this to see the explanation of why this biome can or cannot have Hot Springs.  
@@ -50,7 +50,7 @@ You can click on the listed biomes to check their `locationinfo`.
 ### Result
 The number of biomes listed.
 ## `biometypes`
-Lists [Biome Dictionary](https://github.com/MinecraftForge/MinecraftForge/blob/1.16.x/src/main/java/net/minecraftforge/common/BiomeDictionary.java) Types their biomes.
+Lists Biome Dictionary Types ([1.16](https://github.com/MinecraftForge/MinecraftForge/blob/1.16.x/src/main/java/net/minecraftforge/common/BiomeDictionary.java#L32), [1.18](https://github.com/MinecraftForge/MinecraftForge/blob/1.18.x/src/main/java/net/minecraftforge/common/BiomeDictionary.java#L34)) and their biomes.
 ### Usage
 * `/simplyhotsprings biometypes`  
 Lists all Biome Dictionary Types.
@@ -68,7 +68,7 @@ Generates a Hot Spring.
 Attempts to generate a Hot Spring centered at the position. 
 
 Moves 8 blocks north and 8 blocks west of the given position. Then, if the block is air, moves down until it finds the next solid block and generates the Hot Spring there.  
-May fail if there is a liquid in the way that would spill into the Hot Spring, or if there aren't enough solid blocks to hold the Hot Spring Water. Also fails if the position isn't at least 5 blocks above y=0.
+May fail if there is a liquid in the way that would spill into the Hot Spring, or if there aren't enough solid blocks to hold the Hot Spring Water. Also fails if the position isn't at least 5 blocks above the bottom of the world.
 ### Result
 1 if a Hot Spring was generated.  
 0 if a Hot Spring wasn't generated.
