@@ -1,4 +1,4 @@
-This mod adds Hot Springs with Hot Spring Water.  
+This is a Forge mod that adds Hot Springs with Hot Spring Water.
 
 Hot Spring Water is pretty much exactly like water, except it also gives entities the Regeneration effect and has some steam particles.  
 
