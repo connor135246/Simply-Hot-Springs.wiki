@@ -13,8 +13,8 @@ If you disable BOP Hot Springs, this mod's Hot Springs will generate.
 - To disable in an existing world:  
   1. Get an NBT editor, such as [NBT Explorer](https://github.com/jaquadro/NBTExplorer/releases).
   2. Save and close your world.
-  3. Open the level.dat file in your world's main folder with the NBT editor.
-  4. Expand the Data section.
+  3. Open the `level.dat` file in your world's main folder with the NBT editor.
+  4. Expand the `Data` section.
   5. Set the `generatorOptions` key to `{"generateHotSprings":false}`.
   6. Save your changes.
 
@@ -46,12 +46,12 @@ You probably will also want to disable BOP Hot Springs, so there aren't two type
 - To disable in an existing world:  
   1. Get an NBT editor, such as [NBT Explorer](https://github.com/jaquadro/NBTExplorer/releases).
   2. Save and close your world.
-  3. Open the level.dat file in your world's main folder with the NBT editor.
-  4. Expand the Data section.
+  3. Open the `level.dat` file in your world's main folder with the NBT editor.
+  4. Expand the `Data` section.
   5. Set the `generatorOptions` key to `{"generateHotSprings":false}`.
   6. Save your changes.
 
-- To disable from server.properties, before a world is created:
-  1. Open server.properties.
+- To disable from the `server.properties` file, before a world is created:
+  1. Open `server.properties`.
   2. Set the `generator-settings` option to `{"generateHotSprings"\:false}`.
   3. Save your changes.
