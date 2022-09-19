@@ -23,7 +23,7 @@ If you disable BOP Hot Springs, this mod's Hot Springs will generate.
   2. Set the `generator-settings` option to `{"generateHotSprings"\:false}`.
   3. Save your changes.
 
->Protip: BOP allows you to set the initial generation settings when a world is created from the world creation screen or by the dedicated server. You can turn BOP Hot Springs off by default so that you don't have to remember to turn them off every time! Simply create a file called `world.json` in `.minecraft/config/biomesoplenty` that contains `{"generateHotSprings":false}`.
+>Protip: BOP allows you to set the initial generation settings when a world is created from the world creation screen. You can turn BOP Hot Springs off by default so that you don't have to remember to turn them off every time! Simply create a file called `world.json` in `.minecraft/config/biomesoplenty` that contains `{"generateHotSprings":false}`. Note: this doesn't work on the dedicated server since generation settings are loaded from server.properties.
 
 Alternatively, you can set the config option "Generate Alongside Biomes O' Plenty Hot Springs" to true. This will make this mod's Hot Springs always generate, no matter if BOP Hot Springs are enabled or not. Of course, then there might be two different types of Hot Springs generating in your world.  
 
