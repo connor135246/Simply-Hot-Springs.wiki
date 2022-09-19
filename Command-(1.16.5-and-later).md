@@ -21,7 +21,7 @@ Gives information about a biome and checks whether hot springs can generate ther
 Checks your current biome and whether Hot Springs can generate there.
 * `/simplyhotsprings locationinfo <target>`  
 Checks the entity's current biome and whether Hot Springs can generate there.
-* `/simplyhotpsrings locationinfo <x> <y> <z>`  
+* `/simplyhotpsrings locationinfo <pos>`  
 Checks the biome at the position and whether Hot Springs can generate there.
 * `/simplyhotsprings locationinfo <biome>`  
 Checks the given biome and whether Hot Springs can generate there.
@@ -64,7 +64,7 @@ The number of Biome Dictionary Types or biomes listed.
 ## `placespring`
 Generates a Hot Spring.
 ### Usage
-* `/simplyhotsprings placespring <x> <y> <z>`  
+* `/simplyhotsprings placespring [<pos>]`  
 Attempts to generate a Hot Spring centered at the position. 
 
 Moves 8 blocks north and 8 blocks west of the given position. Then, if the block is air, moves down until it finds the next solid block and generates the Hot Spring there.  
