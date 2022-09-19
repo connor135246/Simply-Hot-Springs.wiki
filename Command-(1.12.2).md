@@ -66,7 +66,7 @@ The number of Biome Dictionary Types or biomes listed.
 ## `placespring`
 Generates a hot spring.
 ### Usage
-* `/simplyhotsprings placespring <x> <y> <z>`  
+* `/simplyhotsprings placespring [<x> <y> <z>]`  
 Attempts to generate a hot spring centered at the position.   
 
 Moves 8 blocks north and 8 blocks west of the given position. Then, if the block is air, moves down until it finds the next solid block and generates the hot spring there.  
