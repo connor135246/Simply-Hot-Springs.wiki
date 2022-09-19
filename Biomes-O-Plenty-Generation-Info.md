@@ -18,8 +18,8 @@ If you disable BOP Hot Springs, this mod's Hot Springs will generate.
   5. Set the `generatorOptions` key to `{"generateHotSprings":false}`.
   6. Save your changes.
 
-- To disable from the `server.properties` file, before a world is created:
-  1. Open `server.properties`.
+- To disable on the dedicated server:
+  1. Open the `server.properties` file.
   2. Set the `generator-settings` option to `{"generateHotSprings"\:false}`.
   3. Save your changes.
 
