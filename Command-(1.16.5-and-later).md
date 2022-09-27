@@ -29,7 +29,7 @@ Checks the given biome and whether Hot Springs can generate there.
 These are the results that are returned:
 1. **The name of the biome.**  
 You can click on this to put it in the chat box, for easy copy-pasting.
-2. **The biome's Types (from Forge's Biome Dictionary ([1.16](https://github.com/MinecraftForge/MinecraftForge/blob/1.16.x/src/main/java/net/minecraftforge/common/BiomeDictionary.java#L32), [1.18](https://github.com/MinecraftForge/MinecraftForge/blob/1.18.x/src/main/java/net/minecraftforge/common/BiomeDictionary.java#L34))).**  
+2. **The biome's Types (from Forge's Biome Dictionary ([1.16](https://github.com/MinecraftForge/MinecraftForge/blob/1.16.x/src/main/java/net/minecraftforge/common/BiomeDictionary.java#L32), [1.18](https://github.com/MinecraftForge/MinecraftForge/blob/1.18.x/src/main/java/net/minecraftforge/common/BiomeDictionary.java#L40))).**  
 You can click on these to put them in the chat box, for easy copy-pasting.
 3. **Whether Hot Springs can generate here.**  
 You can hover over this to see the explanation of why this biome can or cannot have Hot Springs.  
@@ -50,7 +50,7 @@ You can click on the listed biomes to check their `locationinfo`.
 ### Result
 The number of biomes listed.
 ## `biometypes`
-Lists Biome Dictionary Types ([1.16](https://github.com/MinecraftForge/MinecraftForge/blob/1.16.x/src/main/java/net/minecraftforge/common/BiomeDictionary.java#L32), [1.18](https://github.com/MinecraftForge/MinecraftForge/blob/1.18.x/src/main/java/net/minecraftforge/common/BiomeDictionary.java#L34)) and their biomes.
+Lists Biome Dictionary Types ([1.16](https://github.com/MinecraftForge/MinecraftForge/blob/1.16.x/src/main/java/net/minecraftforge/common/BiomeDictionary.java#L32), [1.18](https://github.com/MinecraftForge/MinecraftForge/blob/1.18.x/src/main/java/net/minecraftforge/common/BiomeDictionary.java#L40)) and their biomes.
 ### Usage
 * `/simplyhotsprings biometypes`  
 Lists all Biome Dictionary Types.
