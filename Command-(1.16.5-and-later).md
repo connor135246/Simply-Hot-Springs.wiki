@@ -39,28 +39,28 @@ You can hover over this to see the explanation of why this biome can or cannot h
 ## `biomeslist`
 Lists biomes.  
 ### Usage
-* `/simplyhotsprings biomeslist all`  
+* `/simplyhotsprings biomeslist all [<page>]`  
 Lists all biomes known by Simply Hot Springs.
-* `/simplyhotsprings biomeslist with`  
+* `/simplyhotsprings biomeslist with [<page>]`  
 Lists all biomes known by Simply Hot Springs that CAN generate Hot Springs.
-* `/simplyhotsprings biomeslist without`  
+* `/simplyhotsprings biomeslist without [<page>]`  
 Lists all biomes known by Simply Hot Springs that CANNOT generate Hot Springs.    
 
 You can click on the listed biomes to check their `locationinfo`.
 ### Result
-The number of biomes listed.
+The resulting number of biomes.
 ## `biometypes`
 Lists Biome Dictionary Types ([1.16](https://github.com/MinecraftForge/MinecraftForge/blob/1.16.x/src/main/java/net/minecraftforge/common/BiomeDictionary.java#L32), [1.18](https://github.com/MinecraftForge/MinecraftForge/blob/1.18.x/src/main/java/net/minecraftforge/common/BiomeDictionary.java#L40)) and their biomes.
 ### Usage
-* `/simplyhotsprings biometypes`  
+* `/simplyhotsprings biometypes [<page>]`  
 Lists all Biome Dictionary Types.
-* `/simplyhotsprings biometypes <biome_type>`  
+* `/simplyhotsprings biometypes <biome_type> [<page>]`  
 Lists all biomes that are in the given Biome Dictionary Type.
 
 You can click on the listed Biome Dictionary Types to see all biomes that have that type.  
 You can click on the listed biomes to check their `locationinfo`.
 ### Result
-The number of Biome Dictionary Types or biomes listed.
+The resulting number of Biome Dictionary Types or biomes.
 ## `placespring`
 Generates a Hot Spring.
 ### Usage
