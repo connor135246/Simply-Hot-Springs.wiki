@@ -22,10 +22,10 @@ Follow it underground...
 
 And you'll find a large well of Hot Spring Water.  
 
-![hot spring underground pocket spectator](https://github.com/connor135246/Simply-Hot-Springs/assets/66351014/5cf57f1a-20f1-464c-8c40-1c622d930e80)  
+![hot spring well spectator](https://github.com/connor135246/Simply-Hot-Springs/assets/66351014/5cf57f1a-20f1-464c-8c40-1c622d930e80)  
 
 The rarer "big_wellspring" has a much larger amount of Hot Spring Water, and may have a lava lake below it.  
 
-![hot spring big underground pocket spectator](https://github.com/connor135246/Simply-Hot-Springs/assets/66351014/3b595023-2a4a-4903-83c7-f44c12e3131a)  
+![hot spring big well spectator](https://github.com/connor135246/Simply-Hot-Springs/assets/66351014/3b595023-2a4a-4903-83c7-f44c12e3131a)  
 
 If you set the "Creates Sources" config option to false, wellsprings can be a great source of Hot Spring Water.
