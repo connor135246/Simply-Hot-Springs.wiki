@@ -1,4 +1,4 @@
-The config has 3 different types of Hot Springs you can enable.  
+The config has 3 different types of Hot Springs you can enable or disable.  
 By default, only the "default" Hot Springs are enabled.  
 ### Default
 The "default" Hot Springs look just like [the vanilla water lakes that were removed in 1.18](https://minecraft.fandom.com/wiki/Water_lake).  
