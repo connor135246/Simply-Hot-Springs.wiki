@@ -4,9 +4,9 @@ Hot Spring Water is pretty much exactly like water, except it also gives entitie
 
 You can change the level and timer of the effect, and the effect itself, in the config. You can also prevent Hot Spring Water from making infinite water sources.  
 
-Hot Springs generate rarely on the surface in most Overworld biomes. By default, Hot Springs won't generate in biomes that are dry, sandy, savanna-like, or water-related (oceans, rivers, beaches). In the config, you can change what biomes are allowed, modify the generation rate, or stop Hot Springs from generating completely.  
+Hot Springs generate rarely on the surface in most Overworld biomes. By default, Hot Springs won't generate in biomes that are dry, sandy, savanna-like, or water-related (oceans, rivers, beaches).  
 
-There are a few differences between the 1.12.2 version and the 1.16.5+ versions.  
+There are a few differences depending on what version of Minecraft you're playing on.  
 Check out [Version Differences](https://github.com/connor135246/Simply-Hot-Springs/wiki/Version-Differences).  
 If you're on 1.12.2 and using Biomes O' Plenty, you also should check out [Biomes O' Plenty Generation Info](https://github.com/connor135246/Simply-Hot-Springs/wiki/Biomes-O-Plenty-Generation-Info).
 
