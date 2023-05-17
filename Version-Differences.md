@@ -27,5 +27,4 @@
 
 ## 1.19.2
 #### Generation
-- Hot Spring rarity and allowed biomes are modified with datapacks.
-- You can add custom Hot Springs with datapacks.
+- Hot Spring rarity and allowed biomes are modified with datapacks. You can add custom Hot Springs with datapacks.
