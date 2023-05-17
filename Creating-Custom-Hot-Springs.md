@@ -55,8 +55,8 @@ Optional. If present, these are additional placed features that will be placed a
 The position passed to the additional placed features is at the bottom-north-west corner of the hot spring.  
   > Important: the "minecraft:biome" placement cannot be used in placed features that are referenced from other configured features!
 ### Examples
-There are some screenshots [here](https://github.com/connor135246/Simply-Hot-Springs/wiki/Hot-Spring-Types).  
 You can find examples [here](https://github.com/connor135246/Simply-Hot-Springs/tree/1.19.2/src/main/resources/data/simplyhotsprings/worldgen/configured_feature). You can test these in-game using `/place feature`.  
+There are some screenshots [here](https://github.com/connor135246/Simply-Hot-Springs/wiki/Hot-Spring-Types).  
 
 # Placed Feature
 The position passed to the hot springs feature by its placement will be horizontally in the north-west corner and vertically in the middle of the bounding box. So it's important to consider your _feature_size_y_ and _solid_check_below_level_ when making your placed features. If the feature is tall, you may have use a vertical offset.  
