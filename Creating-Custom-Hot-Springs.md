@@ -9,6 +9,8 @@ To create the random shapes of lakes, minecraft creates a bunch of overlapping s
 Then, any blocks excavated below a certain height from the bottom of the bounding box are filled with the liquid.  
 The spheres aren't perfect spheres and are squashed horizontally and/or vertically - so they're technically "spheroids".  
 ### [Configuration](https://github.com/connor135246/Simply-Hot-Springs/blob/1.19.2/src/main/java/connor135246/simplyhotsprings/common/world/gen/feature/HotSpringsConfiguration.java)
+* `Feature` _type_  
+Use "simplyhotsprings:hot_springs".
 * `BlockStateProvider` _fluid_  
 The fluid that will fill the hot spring.
 * `int` _feature_size_xz_  
@@ -63,6 +65,8 @@ The position passed to the hot springs feature by its placement will be horizont
 Another factor to consider is rarity. If your feature is very large, you may not have to set the rarity filter very high since its hefty space requirements will cause it to be even rarer than it should be.
 ### [Ceiling Aware Heightmap Placement](https://github.com/connor135246/Simply-Hot-Springs/blob/1.19.2/src/main/java/connor135246/simplyhotsprings/common/world/gen/placement/CeilingAwareHeightmapPlacement.java)
 Simply Hot Springs adds a new placement type called the Ceiling Aware Heightmap Placement. This placement behaves similarly to a normal "minecraft:heightmap" placement. However, if it finds itself in a dimension with a bedrock ceiling, it will move down and find the next surface below the ceiling.
+* `Placement` _type_  
+Use "simplyhotsprings:ceiling_aware_heightmap".
 * `Heightmap.Types` _heightmap_  
 Accepts the same values as "[minecraft:heightmap](https://minecraft.fandom.com/wiki/Custom_feature#heightmap)".
 * `IntProvider` _roof_offset_  
