@@ -2,13 +2,13 @@ There are some differences between each version of Simply Hot Springs.
 # Config vs. Datapacks
 In the 1.12.2, 1.16.5, 1.18.1, and 1.18.2 versions these settings are controlled in the config.
 * Hot Spring generation chance  
-* Hot Spring allowed biomes, using Forge's Biome Dictionary  
+* Hot Spring allowed biomes, using Forge's Biome Dictionary ([1.12](https://github.com/MinecraftForge/MinecraftForge/blob/1.12.x/src/main/java/net/minecraftforge/common/BiomeDictionary.java#L42), [1.16](https://github.com/MinecraftForge/MinecraftForge/blob/1.16.x/src/main/java/net/minecraftforge/common/BiomeDictionary.java#L32), [1.18](https://github.com/MinecraftForge/MinecraftForge/blob/1.18.x/src/main/java/net/minecraftforge/common/BiomeDictionary.java#L40))  
 
 In the 1.19.2 version, these settings are controlled with datapacks.
 * Hot Spring generation chance -> change the rarity filter in the placed feature  
 * Hot Spring allowed biomes, using biome tags -> change the contents of the `simplyhotsprings:hot_springs_blacklist` biome tag  
 
-# Misc Differences  
+# Other Differences  
 |  | 1.12.2 | 1.16.5, 1.18.1, 1.18.2, 1.19.2 |
 |---|---|---|
 | Hot Spring generation can be enabled or disabled per dimension | ✅ | ❌ |
