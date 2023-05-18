@@ -64,7 +64,7 @@ Another factor to consider is rarity. If your feature is very large, you may not
 ### [Ceiling Aware Heightmap Placement](https://github.com/connor135246/Simply-Hot-Springs/blob/1.19.2/src/main/java/connor135246/simplyhotsprings/common/world/gen/placement/CeilingAwareHeightmapPlacement.java)
 Simply Hot Springs adds a new placement type called the Ceiling Aware Heightmap Placement. This placement behaves similarly to a normal "minecraft:heightmap" placement. However, if it finds itself in a dimension with a bedrock ceiling, it will move down and find the next surface below the ceiling.
 * `Heightmap.Types` _heightmap_  
-Accepts the same values as "minecraft:heightmap".
+Accepts the same values as "[minecraft:heightmap](https://minecraft.fandom.com/wiki/Custom_feature#heightmap)".
 * `IntProvider` _roof_offset_  
 If the dimension has a ceiling, the y position will be moved down by this amount before searching for a new surface.
 * **Optional** `VerticalAnchor` _max_height_if_below_roof_  
