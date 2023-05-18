@@ -8,7 +8,7 @@ https://minecraft.fandom.com/wiki/Custom_feature
 To create the random shapes of lakes, minecraft creates a bunch of overlapping spheres and excavates them.  
 Then, any blocks excavated below a certain height from the bottom of the bounding box are filled with the liquid.  
 The spheres aren't perfect spheres and are squashed horizontally and/or vertically - so they're technically "spheroids".  
-You can choose how many spheres there are and what size they are in the horizontal and vertical directions.  
+Spheres are placed randomly within the bounding box. You can choose how many spheres there are and what size they are in the horizontal and vertical directions.  
 You can also set the spheres to change diameter at a certain level of the bounding box, which is used to create the [Wellspring](https://github.com/connor135246/Simply-Hot-Springs/wiki/Hot-Spring-Types#wellsprings) features.
 ### [Configuration](https://github.com/connor135246/Simply-Hot-Springs/blob/1.19.2/src/main/java/connor135246/simplyhotsprings/common/world/gen/feature/HotSpringsConfiguration.java)
 * `Feature` _type_  
@@ -30,7 +30,7 @@ If there would be holes that would spill the fluid out, the hot spring won't gen
 If it's zero, there won't be any checks for leaks.  
 If it's negative, the check will be from the top and count downward instead. This is generally only appropriate if the fluid is a gas that flows up instead of down.
 * `IntProvider` _spheres_  
-The number of spheres that will be used to make a hot spring. Spheres are placed randomly within the bounding box.
+The number of spheres that will be used to make a hot spring.
 * `FloatProvider` _sphere_diameter_xz_  
 The range of possible diameters a sphere can have in the horizontal directions.
 * `FloatProvider` _sphere_diameter_y_  
