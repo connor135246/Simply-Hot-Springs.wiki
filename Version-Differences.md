@@ -18,6 +18,8 @@ In the 1.19.2 version, these settings are controlled with datapacks.
 | Grass grows on dirt under Hot Spring Water | ✅ | ❌ |
 | Hot Spring Water drip particles are the right color | ❌ | ✅ |
 
+[Custom Hot Springs](https://github.com/connor135246/Simply-Hot-Springs/wiki/Creating-Custom-Hot-Springs) are currently only in 1.19.2.  
+
 Also, for 1.12.2:
 - Picking up Biomes O' Plenty Hot Spring Water in a Bucket will turn it into Simply Hot Springs Hot Spring Water.
 - See also: [Biomes O' Plenty Generation Info](https://github.com/connor135246/Simply-Hot-Springs/wiki/Biomes-O-Plenty-Generation-Info)
