@@ -14,7 +14,7 @@ You can also set the spheres to change diameter at a certain level of the boundi
 * `Feature` _type_  
 Use "simplyhotsprings:hot_springs".
 * `BlockStateProvider` _fluid_  
-The fluid that will fill the hot spring.
+The block that will fill the hot spring.
 * `int` _feature_size_xz_  
 The horizontal size of the hot spring feature bounding box.  
   > Important: if you set this value to be greater than 16, your placed feature should not offset its x/z coordinates (for example, using the "minecraft:in_square" placement). This is because features are only supposed to modify blocks in a 3x3 chunk area.
