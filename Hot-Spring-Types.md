@@ -6,12 +6,12 @@ The "default" Hot Springs look just like [the vanilla water lakes that were remo
 ![default hot spring](https://github.com/connor135246/Simply-Hot-Springs/assets/66351014/3ab298bb-7e79-4d84-8bf8-e6a7689cd166)  
 
 ### Big
-The "big" Hot Springs look similar to the "default" Hot Springs but are much larger.  
+The "big" Hot Springs look similar to the "default" Hot Springs but are much larger and rarer.  
 
 ![big hot spring](https://github.com/connor135246/Simply-Hot-Springs/assets/66351014/5883b06c-67e1-404d-b15e-ff83d817fbe5)  
 
 ### Wellsprings
-The "wellspring" and "big_wellspring" Hot Springs are rather unique. 
+The "wellspring" and "big_wellspring" Hot Springs are rather unique.  
 You'll find geysers of Hot Spring Water bursting out of the ground.  
 
 ![hot spring geyser](https://github.com/connor135246/Simply-Hot-Springs/assets/66351014/bb26e99a-6f92-415a-b92d-9ee69b68a2aa)  
