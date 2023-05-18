@@ -8,6 +8,8 @@ https://minecraft.fandom.com/wiki/Custom_feature
 To create the random shapes of lakes, minecraft creates a bunch of overlapping spheres and excavates them.  
 Then, any blocks excavated below a certain height from the bottom of the bounding box are filled with the liquid.  
 The spheres aren't perfect spheres and are squashed horizontally and/or vertically - so they're technically "spheroids".  
+You can choose how many spheres there are and what size they are in the horizontal and vertical directions.  
+You can also set the spheres to change diameter at a certain level of the bounding box, which is used to create the [Wellspring](https://github.com/connor135246/Simply-Hot-Springs/wiki/Hot-Spring-Types#wellsprings) features.
 ### [Configuration](https://github.com/connor135246/Simply-Hot-Springs/blob/1.19.2/src/main/java/connor135246/simplyhotsprings/common/world/gen/feature/HotSpringsConfiguration.java)
 * `Feature` _type_  
 Use "simplyhotsprings:hot_springs".
@@ -28,7 +30,7 @@ If there would be holes that would spill the fluid out, the hot spring won't gen
 If it's zero, there won't be any checks for leaks.  
 If it's negative, the check will be from the top and count downward instead. This is generally only appropriate if the fluid is a gas that flows up instead of down.
 * `IntProvider` _spheres_  
-The number of spheres that will be used to make a hot spring.
+The number of spheres that will be used to make a hot spring. Spheres are placed randomly within the bounding box.
 * `FloatProvider` _sphere_diameter_xz_  
 The range of possible diameters a sphere can have in the horizontal directions.
 * `FloatProvider` _sphere_diameter_y_  
@@ -46,7 +48,7 @@ Optional. If omitted, defaults to 0.
 If non-zero, the amount to change the horizontal sphere diameter when it's below _sphere_diameter_xz_extra_below_level_. May be positive or negative.
 * **Optional** `IntProvider` _sphere_diameter_xz_extra_below_level_  
 Optional. If omitted, defaults to 0.  
-If non-zero, spheres with centers below this level will have their sphere diameter changed by _sphere_diameter_xz_extra_.  
+If non-zero, spheres with centers below this level in the bounding box will have their sphere diameter changed by _sphere_diameter_xz_extra_.  
 If it's negative, the check will be from the top and count downward instead.
 * **Optional** `BlockStateProvider` _barrier_  
 Optional. If present, this is the block that will surround the hot spring.  
@@ -58,7 +60,6 @@ The position passed to the additional placed features is at the bottom-north-wes
   > Important: the "minecraft:biome" placement cannot be used in placed features that are referenced from other configured features!
 ### Examples
 You can find examples [here](https://github.com/connor135246/Simply-Hot-Springs/tree/1.19.2/src/main/resources/data/simplyhotsprings/worldgen/configured_feature). You can test these in-game using `/place feature`.  
-There are some screenshots [here](https://github.com/connor135246/Simply-Hot-Springs/wiki/Hot-Spring-Types).  
 
 # Placed Feature
 The position passed to the hot springs feature by its placement will be horizontally in the north-west corner and vertically in the middle of the bounding box. So it's important to consider your _feature_size_y_ and _solid_check_below_level_ when making your placed features. If the feature is tall, you may have use a vertical offset.  
