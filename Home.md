@@ -10,3 +10,19 @@ There are a few differences depending on what version of Minecraft you're playin
 If you're on 1.12.2 and using Biomes O' Plenty, you also should check out [Biomes O' Plenty Generation Info](https://github.com/connor135246/Simply-Hot-Springs/wiki/Biomes-O-Plenty-Generation-Info).
 
 In the 1.19.2 version, there are some new types of Hot Springs you can enable in the config. Take a look at [Hot Spring Types](https://github.com/connor135246/Simply-Hot-Springs/wiki/Hot-Spring-Types). Advanced users can create custom Hot Springs with datapacks. See [Creating Custom Hot Springs](https://github.com/connor135246/Simply-Hot-Springs/wiki/Creating-Custom-Hot-Springs).
+
+Simply Hot Springs is compatible with pretty much all mods that add biomes, such as Biomes O' Plenty and Twilight Forest.
+
+#### Mod Integration
+Data packs are available that add Hot Spring Water to certain biomes in [Terralith](https://www.curseforge.com/minecraft/mc-mods/terralith) and [William Wythers' Overhauled Overworld](https://www.curseforge.com/minecraft/mc-mods/william-wythers-overhauled-overworld), such as Terralith's Yellowstone biome and WWOO's Snowy Thermal Taiga biome.
+
+_1.19.2:_
+- [Terralith data pack](https://www.curseforge.com/minecraft/mc-mods/simply-hot-springs/files/4544359)
+- [WWOO data pack](https://www.curseforge.com/minecraft/mc-mods/simply-hot-springs/files/4544366)
+
+_1.18.2:_
+- [Terralith data pack](https://www.curseforge.com/minecraft/mc-mods/simply-hot-springs/files/4010241)
+- [WWOO data pack](https://www.curseforge.com/minecraft/mc-mods/simply-hot-springs/files/4010243)
+
+_1.18.1:_
+- [Terralith data pack](https://www.curseforge.com/minecraft/mc-mods/simply-hot-springs/files/4010239)
