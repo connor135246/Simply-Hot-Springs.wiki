@@ -16,10 +16,10 @@ Use "simplyhotsprings:hot_springs".
 * `BlockStateProvider` _fluid_  
 The block that will fill the hot spring.
 * `int` _feature_size_xz_  
-The horizontal size of the hot spring feature bounding box.  
+The horizontal size of the hot spring feature bounding box. Must be between 3 and 31.  
   > Important: if you set this value to be greater than 16, your placed feature should not offset its x/z coordinates (for example, using the "minecraft:in_square" placement). This is because features are only supposed to modify blocks in a 3x3 chunk area.
 * `int` _feature_size_y_  
-The vertical size of the hot spring feature bounding box.
+The vertical size of the hot spring feature bounding box. Must be between 3 and 63.  
 * `int` _fluid_level_  
 The height of the fluid, from the bottom of the bounding box.  
 If it's zero, there won't be a fluid.  
@@ -30,7 +30,7 @@ If there would be holes that would spill the fluid out, the hot spring won't gen
 If it's zero, there won't be any checks for leaks.  
 If it's negative, the check will be from the top and count downward instead. This is generally only appropriate if the fluid is a gas that flows up instead of down.
 * `IntProvider` _spheres_  
-The number of spheres that will be used to make a hot spring.
+The number of spheres that will be used to make a hot spring. Maximum: 100.
 * `FloatProvider` _sphere_diameter_xz_  
 The range of possible diameters a sphere can have in the horizontal directions.
 * `FloatProvider` _sphere_diameter_y_  
