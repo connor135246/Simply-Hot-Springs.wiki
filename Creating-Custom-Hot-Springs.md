@@ -53,7 +53,7 @@ If it's negative, the check will be from the top and count downward instead.
 * **Optional** `BlockStateProvider` _barrier_  
 Optional. If present, this is the block that will surround the hot spring.  
 Works like the stone that surrounds vanilla lava lakes - it always replaces blocks touching the fluid, and has a 50% chance of replacing blocks not touching the fluid.  
-Note that it's slightly different from lava pool stone in that the block state is sampled each time it wants to be placed, instead of just once at the start.  
+The block state is sampled each time it wants to be placed.  
 * **Optional** `HolderSet<PlacedFeature>` _additional_placed_features_  
 Optional. If present, these are additional placed features that will be placed after the hot spring.  
 The position passed to the additional placed features is at the bottom-north-west corner of the hot spring.  
