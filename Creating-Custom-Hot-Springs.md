@@ -82,7 +82,7 @@ If the y position ends up below this height, the placement is skipped.
 You can find examples [here](https://github.com/connor135246/Simply-Hot-Springs/tree/1.19.2/src/main/resources/data/simplyhotsprings/worldgen/placed_feature).  
 
 # Biome Modifier
-Use [biome modifiers](https://forge.gemwire.uk/wiki/Biome_Modifiers) to add placed feautes to biomes.  
+Use [biome modifiers](https://forge.gemwire.uk/wiki/Biome_Modifiers) to add placed features to biomes.  
 Instead of using one of Forge's built-in biome modifiers, it's recommended to use the Simply Hot Springs biome modifier to add your hot springs to biomes. This will make your modifier show up in the [command](https://github.com/connor135246/Simply-Hot-Springs/wiki/Command-(1.19.2)), so you can easily test which biomes it generates in.
 ### [Add Hot Springs](https://github.com/connor135246/Simply-Hot-Springs/blob/1.19.2/src/main/java/connor135246/simplyhotsprings/common/world/gen/AddHotSpringsBiomeModifier.java)
 * `BiomeModifier` _type_  
