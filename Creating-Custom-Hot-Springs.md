@@ -83,7 +83,7 @@ You can find examples [here](https://github.com/connor135246/Simply-Hot-Springs/
 
 # Biome Modifier
 Use [biome modifiers](https://forge.gemwire.uk/wiki/Biome_Modifiers) to add placed feautes to biomes.  
-Instead of using one of Forge's built-in biome modifiers, it's recommended to use the Simply Hot Springs biome modifier to add your hot springs to biomes. This will make your modifier show up in the [command](https://github.com/connor135246/Simply-Hot-Springs/wiki/Command-(1.19.2)), so you can easily test which biomes it shows up in.
+Instead of using one of Forge's built-in biome modifiers, it's recommended to use the Simply Hot Springs biome modifier to add your hot springs to biomes. This will make your modifier show up in the [command](https://github.com/connor135246/Simply-Hot-Springs/wiki/Command-(1.19.2)), so you can easily test which biomes it generates in.
 ### [Add Hot Springs](https://github.com/connor135246/Simply-Hot-Springs/blob/1.19.2/src/main/java/connor135246/simplyhotsprings/common/world/gen/AddHotSpringsBiomeModifier.java)
 * `BiomeModifier` _type_  
 Use "simplyhotsprings:add_hot_springs".
