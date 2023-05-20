@@ -9,7 +9,8 @@ Hot Springs generate rarely on the surface in most Overworld biomes. By default,
 There are a few differences depending on what version of Minecraft you're playing on. Check out [Version Differences](https://github.com/connor135246/Simply-Hot-Springs/wiki/Version-Differences).  
 If you're on 1.12.2 and using Biomes O' Plenty, you also should check out [Biomes O' Plenty Generation Info](https://github.com/connor135246/Simply-Hot-Springs/wiki/Biomes-O-Plenty-Generation-Info).
 
-In the 1.19.2 version, there are some new types of Hot Springs you can enable in the config. Take a look at [Hot Spring Types](https://github.com/connor135246/Simply-Hot-Springs/wiki/Hot-Spring-Types). Advanced users can create custom Hot Springs with datapacks. See [Creating Custom Hot Springs](https://github.com/connor135246/Simply-Hot-Springs/wiki/Creating-Custom-Hot-Springs).
+In the 1.19.2 version, there are some new types of Hot Springs you can enable in the config. Take a look at [Hot Spring Types](https://github.com/connor135246/Simply-Hot-Springs/wiki/Hot-Spring-Types).  
+Advanced users can create custom Hot Springs with datapacks. See [Creating Custom Hot Springs](https://github.com/connor135246/Simply-Hot-Springs/wiki/Creating-Custom-Hot-Springs).
 
 Simply Hot Springs is compatible with pretty much all mods that add biomes, such as Terralith and Twilight Forest.
 
