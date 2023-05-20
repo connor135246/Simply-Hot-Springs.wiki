@@ -68,4 +68,6 @@ You can click on the listed biomes to check their `locationinfo`.
 The resulting number of biome tags or biomes.  
 
 # `/place feature <configured_feature>`
-There are various configured Hot Spring examples under the "simplyhotsprings" namespace.
+There are various configured Hot Spring examples under the "simplyhotsprings" namespace.  
+You can place [the different types of Hot Springs from the config](https://github.com/connor135246/Simply-Hot-Springs/wiki/Hot-Spring-Types) as well as a couple others.  
+If the feature fails to place, make sure you have enough solid blocks around you. The wellspring features require you to be ~15-20 blocks underground to have enough space.
