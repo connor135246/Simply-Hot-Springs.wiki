@@ -39,10 +39,10 @@ You can hover over these to see the explanation of why this biome can or cannot 
 The number of different kinds Hot Springs that can generate here.  
 
 ## `biomeslist`
-Lists biomes.  
+Lists biomes. If no Hot Springs are enabled, it fails.  
 ### Usage
 * `/simplyhotsprings biomeslist all [<page>]`  
-Lists all biomes known by Simply Hot Springs. If no Hot Springs are enabled, it fails.
+Lists all biomes known by Simply Hot Springs.
 * `/simplyhotsprings biomeslist with <modifier> [<page>]`  
 Lists all biomes known by Simply Hot Springs that CAN generate the given kind of Hot Springs.
 * `/simplyhotsprings biomeslist without <modifier> [<page>]`  
