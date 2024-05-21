@@ -6,7 +6,7 @@ Subcommands:
 4. `biometypes`
 5. `placespring`  
 
-Each command sets a useful value to [QueryResult](https://minecraft.fandom.com/wiki/Commands/stats).
+Each command sets a useful value to [QueryResult](https://minecraft.wiki/w/Commands/stats).
 ## `help`
 Explains what each subcommand does.
 ### Usage
