@@ -6,7 +6,7 @@ Subcommands:
 4. `biometypes`
 5. `placespring`  
 
-Each command returns a useful [result](https://minecraft.fandom.com/wiki/Commands/execute#Store_subcommand).
+Each command returns a useful [result](https://minecraft.wiki/w/Commands/execute#Store_subcommand).
 ## `help`
 Explains what each subcommand does.
 ### Usage
