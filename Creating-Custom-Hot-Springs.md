@@ -1,8 +1,8 @@
 In 1.19.2, you can create custom Hot Springs with data packs.  
 This page assumes you know how to make a data pack and how configured features and placed features work.  
 If you don't, take a look at these:  
-https://minecraft.fandom.com/wiki/Data_pack  
-https://minecraft.fandom.com/wiki/Custom_feature
+https://minecraft.wiki/w/Data_pack  
+https://minecraft.wiki/w/Custom_feature
 # Configured Feature
 ### How Does It Work?
 To create the random shapes of lakes, minecraft creates a bunch of overlapping spheres and excavates them.  
@@ -69,7 +69,7 @@ Simply Hot Springs adds a new placement type called the Ceiling Aware Heightmap 
 * `Placement` _type_  
 Use "simplyhotsprings:ceiling_aware_heightmap".
 * `Heightmap.Types` _heightmap_  
-Accepts the same values as "[minecraft:heightmap](https://minecraft.fandom.com/wiki/Custom_feature#heightmap)".
+Accepts the same values as "[minecraft:heightmap](https://minecraft.wiki/w/Custom_feature#heightmap)".
 * `IntProvider` _roof_offset_  
 If the dimension has a ceiling, the y position will be moved down by this amount before searching for a new surface.
 * **Optional** `VerticalAnchor` _max_height_if_below_roof_  
