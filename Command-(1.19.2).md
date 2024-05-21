@@ -5,7 +5,7 @@ Subcommands:
 3. `biomeslist`  
 4. `biometags`  
 
-Each command returns a useful [result](https://minecraft.fandom.com/wiki/Commands/execute#Store_subcommand).  
+Each command returns a useful [result](https://minecraft.wiki/w/Commands/execute#Store_subcommand).  
 
 ## `help`
 Explains what each subcommand does.
